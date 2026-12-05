@@ -1,5 +1,5 @@
 // Network first, saved copy when offline. API calls are never cached.
-const CACHE = 'team-attendance-v9';
+const CACHE = 'team-attendance-v9.1.1.0';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'logic.js', 'db.js', 'store.js', 'files.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
